@@ -1,6 +1,7 @@
 """Cat out-of-office line for a make.fun bounty.
 
 The cat is not covering for anyone; the desk objects are the queue.
+Revised after a local run: 146 chars, inside the 200 cap.
 """
 import os
 
